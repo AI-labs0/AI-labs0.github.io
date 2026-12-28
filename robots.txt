@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://iijongmun347-sudo.github.io/sitemap.xml
+Sitemap: https://ai-labs0.github.io/sitemap.xml
